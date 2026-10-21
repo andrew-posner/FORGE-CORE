@@ -38,3 +38,12 @@ I randomly decided to change the keybaords name again. It's now called FURNACE. 
 <img width="1179" height="548" alt="Screenshot 2026-10-04 at 3 02 11 PM" src="https://github.com/user-attachments/assets/d5d3737b-41fb-418c-87f1-84d26cf78fd4" />
 
 **Total time spent: 30 minutes**
+
+
+## Reordering gpio expander
+
+So all my parts and the pcb came. I just realized I got a wrong model of the MCP23017, and it doesnt fit in the pcb. I reordered it on amazon, along with keys and stabilzers. All other components fit, I'm looking forwards to starting soldering.
+
+<img width="1470" height="796" alt="Screenshot 2026-10-21 at 10 29 00 AM" src="https://github.com/user-attachments/assets/64c8e04d-d00d-453b-980b-205c11788a30" />
+
+**Total time spent: 30 minutes**
